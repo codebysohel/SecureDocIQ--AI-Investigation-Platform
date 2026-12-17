@@ -159,13 +159,3 @@ frontend/
 
 ---
 
-## Author
-
-**Ashwathi M**
-
-GitHub: https://github.com/ashcodez11
-
----
-
-> Built to explore production-grade Retrieval-Augmented AI systems with a focus on security, explainability, and modern user experience.
-
