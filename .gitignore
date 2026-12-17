@@ -1,0 +1,26 @@
+# Environment variables
+**/.env
+
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Chroma Vector DB
+backend/chroma_db/
+
+# Node
+**/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
